@@ -1,0 +1,8 @@
+{
+  "name": "WINDOWWISE",
+  "description": "Intelligent Communication When Connectivity Is Limited — Fresh Priority Transmission simulator and encrypted two-device WebSocket communication system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
